@@ -1,0 +1,9 @@
+fastapi==0.104.1
+strawberry-graphql[fastapi]==0.215.0
+pydantic==2.5.0
+uvicorn[standard]==0.24.0
+python-dotenv==1.0.0
+httpx==0.25.2
+python-multipart==0.0.6
+shopify-api==13.1.0
+aiofiles==23.2.1
